@@ -7,4 +7,5 @@ The panel's **Update** button reads `latest.json` and installs the zip it points
 
 | Version | File |
 |---|---|
+| 0.14.5 | [R07Effect-0.14.5-update.zip](releases/R07Effect-0.14.5-update.zip) |
 | 0.14.4 | [R07Effect-0.14.4-update.zip](releases/R07Effect-0.14.4-update.zip) |
