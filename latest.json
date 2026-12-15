@@ -1,5 +1,5 @@
 {
-  "version": "0.14.6",
-  "url": "https://raw.githubusercontent.com/farouk-R07/R07Effect-releases/main/releases/R07Effect-0.14.6-update.zip",
-  "notes": "Fixes the Update button: visible progress, clear errors, works on AE/PPro 2020."
+  "version": "0.14.7",
+  "url": "https://raw.githubusercontent.com/farouk-R07/R07Effect-releases/main/releases/R07Effect-0.14.7-update.zip",
+  "notes": "Fixes the 'Expected: :' render error, MOV render on every machine (ffmpeg is prepared automatically), and Paste Image in the 3D Carousel."
 }
