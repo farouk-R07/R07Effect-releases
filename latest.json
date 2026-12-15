@@ -1,5 +1,5 @@
 {
-  "version": "0.14.5",
-  "url": "https://raw.githubusercontent.com/farouk-R07/R07Effect-releases/main/releases/R07Effect-0.14.5-update.zip",
-  "notes": "Test release for the Update button."
+  "version": "0.14.6",
+  "url": "https://raw.githubusercontent.com/farouk-R07/R07Effect-releases/main/releases/R07Effect-0.14.6-update.zip",
+  "notes": "Fixes the Update button: visible progress, clear errors, works on AE/PPro 2020."
 }
