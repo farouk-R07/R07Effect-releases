@@ -1,2 +1,10 @@
-# R07Effect-releases
-R07 Effect plugin releases (update channel)
+# R07 Effect · releases
+
+Update channel for the R07 Effect panel (After Effects / Premiere Pro 2020+).
+The panel's **Update** button reads `latest.json` and installs the zip it points to.
+
+قناة التحديثات لبلجن R07 Effect. زر «تحديث» جوه البلجن بيقرا `latest.json` ويثبّت الملف اللي فيه.
+
+| Version | File |
+|---|---|
+| 0.14.4 | [R07Effect-0.14.4-update.zip](releases/R07Effect-0.14.4-update.zip) |
