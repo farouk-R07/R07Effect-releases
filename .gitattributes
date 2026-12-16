@@ -1,0 +1,4 @@
+*.zip binary
+*.webp binary
+*.jpg binary
+ffmpeg/win/* binary
