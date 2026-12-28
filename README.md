@@ -8,7 +8,7 @@
 <img src="media/clips/reel.webp" alt="R07 Effect showreel" width="800">
 
 [![Download](https://img.shields.io/badge/Download-r07effect.pages.dev-ff7a1a?style=for-the-badge)](https://r07effect.pages.dev)
-[![Version](https://img.shields.io/badge/version-0.15.1-222?style=for-the-badge)](latest.json)
+[![Version](https://img.shields.io/badge/version-0.23.0-222?style=for-the-badge)](latest.json)
 
 ![After Effects](https://img.shields.io/badge/After%20Effects-2020%2B-9999FF?logo=adobeaftereffects&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-2020%2B-9999FF?logo=adobepremierepro&logoColor=white)
@@ -25,11 +25,11 @@
 
 ## English
 
-**R07 Effect** is one panel inside After Effects and Premiere Pro with **500+ animated templates in 10 effect tabs**. Pick a style, change the text, colors and timing, then add it to your timeline in one click, as editable layers or as a transparent video. The whole interface works in **English and Arabic** and switches with one click, and every template writes Arabic right to left correctly.
+**R07 Effect** is one panel inside After Effects and Premiere Pro with **500+ animated templates in 14 effect tabs**. Pick a style, change the text, colors and timing, then add it to your timeline in one click, as editable layers or as a transparent video. The whole interface works in **English and Arabic** and switches with one click, and every template writes Arabic right to left correctly.
 
 ### Why R07 Effect
 
-- **500+ templates, 10 tabs:** maps, titles, social media, Motion 3D, newspapers, documentary, infographics, search bars, 3D carousel and text animations.
+- **500+ templates, 14 tabs:** captions, silence cut, audio waves, profile cards, maps, titles, social media, Motion 3D, newspapers, documentary, infographics, search bars, 3D carousel and text animations.
 - **Live preview:** see the template move inside the panel before you add it.
 - **Editable layers or alpha video:** native layers you can keep editing, or a transparent MOV ready for any timeline.
 - **Arabic done right:** correct RTL shaping in every template, plus a full Arabic interface.
@@ -62,10 +62,35 @@ Click the **Update** button in the panel header. When a new version is available
 
 ---
 
+## What's new in 0.23.0 · الجديد في 0.23.0
+
+Everything added since 0.16.13. Press **Update** inside the plugin to get it.<br>
+كل اللي اتضاف من بعد 0.16.13. دوس **تحديث** جوه البلجن وهينزل لوحده.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="media/clips/captions.webp" width="400" alt="Captions"><br><b>Captions · الكابشن</b><br>Turns speech into captions on your own computer, in 10 styles. On a Mac, whisper-cpp has to be installed first.<br>بيحوّل الكلام لكابشن على جهازك، بـ 10 ستايلات. على الماك محتاج تسطّب whisper-cpp الأول.</td>
+<td align="center" width="50%"><img src="media/clips/silence.webp" width="400" alt="Silence Cut"><br><b>Silence Cut · قص السكتات</b><br>Finds the silent parts and cuts them all with one button.<br>بيلاقي السكتات ويقصها كلها بزرار واحد.</td>
+</tr>
+<tr>
+<td align="center"><img src="media/clips/audiowave.webp" width="400" alt="Audio Waves"><br><b>Audio Waves · موجات الصوت</b><br>50 shapes that move with your sound.<br>50 شكل بيتحركوا مع الصوت.</td>
+<td align="center"><img src="media/clips/cards.webp" width="400" alt="Profile Cards"><br><b>Profile Cards · كروت البروفايل</b><br>Animated cards for players, characters and guests.<br>كروت متحركة للاعيبة والشخصيات والضيوف.</td>
+</tr>
+</table>
+
+- **Favorites · المفضلة:** star a template to move it to the top. نجمة على القالب تطلّعه أول القايمة.
+- **Saved settings · حفظ الإعدادات:** save a look with a name and reuse it. احفظ الشكل باسم واستخدمه تاني.
+- **Report or suggest · بلّغ أو اقترح:** message us from inside the plugin. كلّمنا من جوه البلجن.
+- **Arabic text layers · طبقات النص العربي:** joined and in the right order in After Effects. متوصلة وبالترتيب الصح في أفتر.
+- **License and settings stay after an update · الترخيص والإعدادات بيفضلوا بعد التحديث.**
+- **Usage counter · عدّاد الاستخدام:** counts which tabs and templates are used most, with no images, text or user details. Turn it off from ☰. بيعدّ أكتر التابات والقوالب استخدامًا بس، من غير صور ولا كلام ولا أي تفاصيل، وتقدر تقفله من ☰.
+
+---
+
 ## Effects · الإيفكتات
 
-About **510 templates** across **10 tabs**. These clips are captured from the plugin itself.<br>
-حوالي **510 قالب** في **10 تابات**. المقاطع دي متسجّلة من جوه البلجن نفسه.
+More than **500 templates** across **14 tabs**.<br>
+أكتر من **500 قالب** في **14 تابة**.
 
 <table>
 <tr>
@@ -128,11 +153,11 @@ About **510 templates** across **10 tabs**. These clips are captured from the pl
 
 ## العربية
 
-**R07 Effect** بانل واحد جوه أفتر إفكت وبريميير فيه **أكتر من 500 قالب متحرك في 10 تابات**. اختار الستايل، غيّر النص والألوان والتوقيت، وبضغطة واحدة يتضاف للتايم لاين كلايرز تقدر تعدّلها أو كفيديو بخلفية شفافة. الواجهة كلها **بالعربي والإنجليزي** وبتتغير بضغطة زر، وكل القوالب بتكتب العربي من اليمين للشمال صح.
+**R07 Effect** بانل واحد جوه أفتر إفكت وبريميير فيه **أكتر من 500 قالب متحرك في 14 تابة**. اختار الستايل، غيّر النص والألوان والتوقيت، وبضغطة واحدة يتضاف للتايم لاين كلايرز تقدر تعدّلها أو كفيديو بخلفية شفافة. الواجهة كلها **بالعربي والإنجليزي** وبتتغير بضغطة زر، وكل القوالب بتكتب العربي من اليمين للشمال صح.
 
 ### ليه R07 Effect
 
-- **أكتر من 500 قالب في 10 تابات:** خرائط، عناوين، سوشيال ميديا، موشن 3D، جرايد، وثائقي، إنفوجرافيك، شريط بحث، كاروسيل 3D، وأنيميشن نصوص.
+- **أكتر من 500 قالب في 14 تابة:** كابشن، قص السكتات، موجات الصوت، كروت بروفايل، خرائط، عناوين، سوشيال ميديا، موشن 3D، جرايد، وثائقي، إنفوجرافيك، شريط بحث، كاروسيل 3D، وأنيميشن نصوص.
 - **معاينة مباشرة:** شوف القالب بيتحرك جوه البانل قبل ما تضيفه.
 - **لايرز أو فيديو شفاف:** لايرز عادية تفضل تعدّل فيها، أو فيديو MOV بخلفية شفافة ينفع في أي تايم لاين.
 - **عربي مظبوط:** كتابة عربي صح في كل قالب، وواجهة عربي كاملة.
