@@ -8,7 +8,7 @@
 <img src="media/clips/reel.webp" alt="R07 Effect showreel" width="800">
 
 [![Download](https://img.shields.io/badge/Download-r07effect.pages.dev-ff7a1a?style=for-the-badge)](https://r07effect.pages.dev)
-[![Version](https://img.shields.io/badge/version-0.23.0-222?style=for-the-badge)](latest.json)
+[![Version](https://img.shields.io/badge/version-0.24.0-222?style=for-the-badge)](latest.json)
 
 ![After Effects](https://img.shields.io/badge/After%20Effects-2020%2B-9999FF?logo=adobeaftereffects&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-2020%2B-9999FF?logo=adobepremierepro&logoColor=white)
@@ -25,11 +25,11 @@
 
 ## English
 
-**R07 Effect** is one panel inside After Effects and Premiere Pro with **500+ animated templates in 14 effect tabs**. Pick a style, change the text, colors and timing, then add it to your timeline in one click, as editable layers or as a transparent video. The whole interface works in **English and Arabic** and switches with one click, and every template writes Arabic right to left correctly.
+**R07 Effect** is one panel inside After Effects and Premiere Pro with **500+ animated templates in 16 effect tabs**. Pick a style, change the text, colors and timing, then add it to your timeline in one click, as editable layers or as a transparent video. The whole interface works in **English and Arabic** and switches with one click, and every template writes Arabic right to left correctly.
 
 ### Why R07 Effect
 
-- **500+ templates, 14 tabs:** captions, silence cut, audio waves, profile cards, maps, titles, social media, Motion 3D, newspapers, documentary, infographics, search bars, 3D carousel and text animations.
+- **500+ templates, 16 tabs:** transitions, audio fix, captions, silence cut, audio waves, profile cards, maps, titles, social media, Motion 3D, newspapers, documentary, infographics, search bars, 3D carousel and text animations.
 - **Live preview:** see the template move inside the panel before you add it.
 - **Editable layers or alpha video:** native layers you can keep editing, or a transparent MOV ready for any timeline.
 - **Arabic done right:** correct RTL shaping in every template, plus a full Arabic interface.
@@ -48,11 +48,11 @@
 1. Download the plugin from **[r07effect.pages.dev](https://r07effect.pages.dev)** and unzip it.
 2. Open the `install` folder and run `install_windows.bat` (Windows) or `install_mac.command` (macOS).
 3. Open After Effects or Premiere Pro, then go to **Window › Extensions › R07 Effect**.
-4. Have a license key? Enter it on the activation screen. No key? The 7-day trial starts by itself.
+4. Have a license key? Enter it on the activation screen. No key? Type your email and the 7-day trial starts.
 
 ### Trial and license
 
-- **7-day free trial:** every template is open, no key and no card needed.
+- **7-day free trial:** every template is open. You only need your email, no key and no card.
 - **After the trial:** the plugin keeps working in **free mode** with the free templates (all Text Animations, a set of Titles, and a few templates in each tab). Locked templates still show in the preview.
 - **Full version:** one license unlocks every effect and every update. Get it from **[the website](https://r07effect.pages.dev)**, then enter the key from **☰ › License** inside the panel.
 
@@ -62,7 +62,18 @@ Click the **Update** button in the panel header. When a new version is available
 
 ---
 
-## What's new in 0.23.0 · الجديد في 0.23.0
+## What's new in 0.24.0 · الجديد في 0.24.0
+
+Press **Update** inside the plugin to get it.<br>
+دوس **تحديث** جوه البلجن وهينزل لوحده.
+
+- **Transitions · الانتقالات:** choose the cuts and a transition, and it goes on all of them with its sound in one press. 6 transitions, and clearing them leaves your clips as they were. اختار القطعات والانتقال، ويتحط عليهم كلهم بصوته بضغطة واحدة. 6 انتقالات، ولو مسحتهم كليباتك بترجع زي ما كانت.
+- **Audio Fix · تحسين الصوت:** cleans the speech and brings it to the right level with one button. Your original sound is only muted, and one button brings it back. بينضّف الكلام ويوصّله للمستوى المظبوط بضغطة واحدة، وصوتك الأصلي بيرجع بزرار.
+- **Free trial by email · التجربة بالإيميل:** a new trial starts after you type your email. A trial that is already running continues as it is. التجربة الجديدة بتبدأ بعد ما تكتب إيميلك، واللي تجربته شغالة بتكمل زي ما هي.
+
+---
+
+## Added in 0.23.0 · اتضاف في 0.23.0
 
 Everything added since 0.16.13. Press **Update** inside the plugin to get it.<br>
 كل اللي اتضاف من بعد 0.16.13. دوس **تحديث** جوه البلجن وهينزل لوحده.
@@ -89,8 +100,8 @@ Everything added since 0.16.13. Press **Update** inside the plugin to get it.<br
 
 ## Effects · الإيفكتات
 
-More than **500 templates** across **14 tabs**.<br>
-أكتر من **500 قالب** في **14 تابة**.
+More than **500 templates** across **16 tabs**.<br>
+أكتر من **500 قالب** في **16 تابة**.
 
 <table>
 <tr>
@@ -153,11 +164,11 @@ More than **500 templates** across **14 tabs**.<br>
 
 ## العربية
 
-**R07 Effect** بانل واحد جوه أفتر إفكت وبريميير فيه **أكتر من 500 قالب متحرك في 14 تابة**. اختار الستايل، غيّر النص والألوان والتوقيت، وبضغطة واحدة يتضاف للتايم لاين كلايرز تقدر تعدّلها أو كفيديو بخلفية شفافة. الواجهة كلها **بالعربي والإنجليزي** وبتتغير بضغطة زر، وكل القوالب بتكتب العربي من اليمين للشمال صح.
+**R07 Effect** بانل واحد جوه أفتر إفكت وبريميير فيه **أكتر من 500 قالب متحرك في 16 تابة**. اختار الستايل، غيّر النص والألوان والتوقيت، وبضغطة واحدة يتضاف للتايم لاين كلايرز تقدر تعدّلها أو كفيديو بخلفية شفافة. الواجهة كلها **بالعربي والإنجليزي** وبتتغير بضغطة زر، وكل القوالب بتكتب العربي من اليمين للشمال صح.
 
 ### ليه R07 Effect
 
-- **أكتر من 500 قالب في 14 تابة:** كابشن، قص السكتات، موجات الصوت، كروت بروفايل، خرائط، عناوين، سوشيال ميديا، موشن 3D، جرايد، وثائقي، إنفوجرافيك، شريط بحث، كاروسيل 3D، وأنيميشن نصوص.
+- **أكتر من 500 قالب في 16 تابة:** انتقالات، تحسين الصوت، كابشن، قص السكتات، موجات الصوت، كروت بروفايل، خرائط، عناوين، سوشيال ميديا، موشن 3D، جرايد، وثائقي، إنفوجرافيك، شريط بحث، كاروسيل 3D، وأنيميشن نصوص.
 - **معاينة مباشرة:** شوف القالب بيتحرك جوه البانل قبل ما تضيفه.
 - **لايرز أو فيديو شفاف:** لايرز عادية تفضل تعدّل فيها، أو فيديو MOV بخلفية شفافة ينفع في أي تايم لاين.
 - **عربي مظبوط:** كتابة عربي صح في كل قالب، وواجهة عربي كاملة.
@@ -169,7 +180,7 @@ More than **500 templates** across **14 tabs**.<br>
 1. حمّل البلجن من **[r07effect.pages.dev](https://r07effect.pages.dev)** وفك الضغط.
 2. افتح فولدر `install` وشغّل `install_windows.bat` على ويندوز أو `install_mac.command` على ماك.
 3. افتح أفتر إفكت أو بريميير، وبعدين **Window › Extensions › R07 Effect**.
-4. معاك كود ترخيص؟ اكتبه في شاشة التفعيل. مش معاك؟ التجربة 7 أيام بتبدأ لوحدها.
+4. معاك كود ترخيص؟ اكتبه في شاشة التفعيل. مش معاك؟ اكتب إيميلك والتجربة 7 أيام بتبدأ.
 
 ### التجربة والترخيص
 
@@ -197,8 +208,8 @@ After Effects and Premiere Pro 2020 up to the latest, on Windows and macOS.<br>
 <details>
 <summary><b>Do I need a key for the trial? · محتاج كود عشان أجرّب؟</b></summary>
 
-No. Install it and the 7-day trial starts by itself.<br>
-لأ. ثبّته والتجربة 7 أيام بتبدأ لوحدها.
+No. Install it, type your email, and the 7-day trial starts.<br>
+لأ. ثبّته واكتب إيميلك، والتجربة 7 أيام بتبدأ.
 </details>
 
 <details>
